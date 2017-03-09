@@ -24,3 +24,6 @@ It also includes discussions of:
 - using validation for special type of textFields (e.g., e-mail)
 - using an ImagePicker control to select an image from the iPhone Photo Album
 
+- **Bob-2** is the branch which is currently in development and will cover use of a Table View in which the Member View created in Bob-1 is used to both edit and create new members.   This branch will eventually be merged with the Master Branch and we will then create a Bob-2S branch (starting branch for a lecture for this phase of the project.
+
+Future additional branches will be documented here.
