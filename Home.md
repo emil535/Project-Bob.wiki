@@ -6,6 +6,9 @@ You should have some knowledge of the following:
 * Beginner level understanding of Swift
 * You should understand Constraints and how they work
 
+## Keynote Slide Deck
+A pdf version of the slide decks for each of the lectures is also available for download.
+
 ## What is in the code?
 - **Master Branch** contains the current final version for the completed project Bob.  This consists of code for all three phases of this project, which cover various topics.
 
