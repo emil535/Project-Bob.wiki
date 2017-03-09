@@ -1,1 +1,1 @@
-If you have questions please feel free to contact me on [https://swiftcodersla.slack.com/messages/@emil535/](url)
+If you have questions please feel free to contact me on [SlackLA](https://swiftcodersla.slack.com/messages/@emil535/details/)
