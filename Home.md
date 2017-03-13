@@ -34,7 +34,7 @@ It also includes discussions of:
 
 - **Bob-2** is the branch which is currently in development and will cover use of a Table View in which the Member View created in Bob-1 is used to both edit and create new members.   This branch will eventually be merged with the Master Branch and we will then create a Bob-2S branch (starting branch for a lecture for this phase of the project.
 
-# Guide for Project Bob - Part 1
+# Guide for Project Bob 
 Project Bob is a set of three lectures which result in building a simple application.  
 
 - Bob 1 - Working with TextFields and Image Pickers to collect data for a person
@@ -78,11 +78,9 @@ As we proceed with the lecture, we will enable (and sometimes disable) various l
 
 
 
-Bob-2 is under  construction.
+## Bob-2 
+is under  construction.  
 
 If you have questions please feel free to contact me on [https://swiftcodersla.slack.com/messages/@emil535/](url)
-
-
-
 
 Future additional branches will be documented here.
