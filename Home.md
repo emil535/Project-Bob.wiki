@@ -34,4 +34,55 @@ It also includes discussions of:
 
 - **Bob-2** is the branch which is currently in development and will cover use of a Table View in which the Member View created in Bob-1 is used to both edit and create new members.   This branch will eventually be merged with the Master Branch and we will then create a Bob-2S branch (starting branch for a lecture for this phase of the project.
 
+# Guide for Project Bob - Part 1
+Project Bob is a set of three lectures which result in building a simple application.  
+
+- Bob 1 - Working with TextFields and Image Pickers to collect data for a person
+- Bob 2 - Adding person data to a custom Table View, editing it and managing the Table View
+- Bob 3 - Persisting the data using Core Data.
+
+For each lecture there is an associated PDF of the Keynote slide presentation that is used for the lecture.   The PDF files can be downloaded directly from this REPO.
+
+If you plan to attend the lecture or want to step through it on your own, you should read the following instructions.
+
+## Bob 1 
+### To Start
+
+- Download a copy of the **Project Bob** code from the **Bob-1S  Branch**
+- Download a copy of **Bob.pdf**  - this is the slide deck for the lecture.
+
+Your Main.Storyboard should look like this:
+
+![image](https://cloud.githubusercontent.com/assets/7109433/23766157/84777e08-04b8-11e7-9614-17423247e80d.png)
+
+If you try and RUN this code you will get this error:
+![image](https://cloud.githubusercontent.com/assets/7109433/23766426/99fa9c8c-04b9-11e7-8327-fbc40709e815.png)
+
+## This is INTENTIONAL.    
+Note that all of the code lines that we want to add during the lecture are already in the file you downloaded, but they are commented out.   Code will be added as we go through each slide of the lecture by uncommenting (activating) the code which is relevant.   Doing it this way will keep the lecture and code correct and synched up.
+
+## MemberViewController
+The only code active when we start in the View Controller file is:
+![image](https://cloud.githubusercontent.com/assets/7109433/23766802/17ad2536-04bb-11e7-8725-d2e1ad94dfb3.png)
+
+Note that there are several lines commented out with /*.....*/.    
+We can suppress this very simply by:
+
+- [ ] Add  /  to the leading  marker  /*  an addition /  so that it reads:  //*
+Add // to the trailing marker */  an additional // so that it reads:  //*/
+
+You should now have enabled three lines of code and your app should run without an error.
+![image](https://cloud.githubusercontent.com/assets/7109433/23767059/04fa7a3c-04bc-11e7-8fbd-14fbef6ee2b5.png)
+
+As we proceed with the lecture, we will enable (and sometimes disable) various lines of code, but at the end of this process you will have a working copy of Bob-1.
+
+
+
+Bob-2 is under  construction.
+
+If you have questions please feel free to contact me on [https://swiftcodersla.slack.com/messages/@emil535/](url)
+
+
+
+
 Future additional branches will be documented here.
