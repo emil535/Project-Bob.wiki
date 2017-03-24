@@ -1,16 +1,15 @@
 # Welcome to the Project-Bob wiki!
 Project Bob is a series of three lectures which step through the creation of a simple application.  The intent is to provide a basic understanding of some of the key features that a beginner using Swift and Xcode is likely to need.
-## Prerequisites
-You should have some knowledge of the following:
-* Beginner level understanding Xcode
-* Beginner level understanding of Swift
-* You should understand Constraints and how they work
 
 ## Keynote Slide Deck
-A pdf version of the slide decks for each of the lectures is also available for download.
+A pdf version of the slide decks for each of the lectures is also available for download and is included when you clone the project.
 
 ## What is in the code?
 - **Master Branch** contains the current final version for the completed project Bob.  This consists of code for all three phases of this project, which cover various topics.
+
+* Bob 1 - Working with TextFields and Image Pickers to collect data for a person.   The completed version of this project is the starting point for Bob 2
+* Bob 2 - Adding person data to a Table View, editing it and managing the Table View. We cover segues, custom cell, and uses of the Table View.
+* Bob 3 - Persisting the data using Core Data.
 
 ***
 
@@ -34,53 +33,75 @@ It also includes discussions of:
 
 - **Bob-2** is the branch which is currently in development and will cover use of a Table View in which the Member View created in Bob-1 is used to both edit and create new members.   This branch will eventually be merged with the Master Branch and we will then create a Bob-2S branch (starting branch for a lecture for this phase of the project.
 
-# Guide for Project Bob 
-Project Bob is a set of three lectures which result in building a simple application.  
+# Instructions:  Project Bob-1
 
-- Bob 1 - Working with TextFields and Image Pickers to collect data for a person
-- Bob 2 - Adding person data to a custom Table View, editing it and managing the Table View
-- Bob 3 - Persisting the data using Core Data.
+In order to participate actively in the DEMO you will need the following: 
+1. A MacBook with a copy of Xcode installed.   
+2. You should have some familiarity with SWIFT 3.0
+3. You should have some familiarity with Xcode 8.2
+4. YOU will get the most value if you download  * * 1. the Project Bob Repo for this DEMO.
 
-For each lecture there is an associated PDF of the Keynote slide presentation that is used for the lecture.   The PDF files can be downloaded directly from this REPO.
+# Quick Start 
+_If you understand how the terminal command language works you can just enter the following SIX  lines into the terminal.   Detailed instructions are provided below._
 
-If you plan to attend the lecture or want to step through it on your own, you should read the following instructions.
+`cd documents`
 
-## Bob 1 
-### To Start
+`mkdir DemoBob`
 
-- Download a copy of the **Project Bob** code from the **Bob-1S  Branch**
-- Download a copy of **Bob.pdf**  - this is the slide deck for the lecture.
+`cd DemoBob`
+
+`git clone -b Bob-1S https://github.com/emil535/Project-Bob.git Bob-1`
+
+`cd Bob-1`
+
+`ls`
+
+This will create a folder in your Documents folder called DemoBob and will clone (copy) the Bob-1S branch into a sub folder called Bob-1, which we will use during the demo.
+
+You can confirm that you have the correct by set up by looking at the file:  MemberViewController.swift
+
+which has the comment:  **//  This is a STARTING POINT for those following the lecture for Bob-1**
+
+
+***
+
+
+Download a copy of the **Project Bob** code from the **Bob-1S  Branch**
+
 
 Your Main.Storyboard should look like this:
 
 ![image](https://cloud.githubusercontent.com/assets/7109433/23766157/84777e08-04b8-11e7-9614-17423247e80d.png)
 
-If you try and RUN this code you will get this error:
-![image](https://cloud.githubusercontent.com/assets/7109433/23766426/99fa9c8c-04b9-11e7-8327-fbc40709e815.png)
 
-## This is INTENTIONAL.    
-Note that all of the code lines that we want to add during the lecture are already in the file you downloaded, but they are commented out.   Code will be added as we go through each slide of the lecture by uncommenting (activating) the code which is relevant.   Doing it this way will keep the lecture and code correct and synched up.
 
 ## MemberViewController
-The only code active when we start in the View Controller file is:
+Note that most of the code in this branch has been commented out with /\*...code ...\*/.  This is illustrated in the first few lines  in the image below:
 ![image](https://cloud.githubusercontent.com/assets/7109433/23766802/17ad2536-04bb-11e7-8725-d2e1ad94dfb3.png)
-
-Note that there are several lines commented out with /*.....*/.    
+   
 We can suppress this very simply by:
 
-- [ ] Add  /  to the leading  marker  /*  an addition /  so that it reads:  //*
-Add // to the trailing marker */  an additional // so that it reads:  //*/
+- [ ] Add  /  to the leading  marker  /\*  an addition /  so that it reads:  //\*
+Add // to the trailing marker \*/  an additional // so that it reads:  //\*/
 
 You should now have enabled three lines of code and your app should run without an error.
 ![image](https://cloud.githubusercontent.com/assets/7109433/23767059/04fa7a3c-04bc-11e7-8fbd-14fbef6ee2b5.png)
 
 As we proceed with the lecture, we will enable (and sometimes disable) various lines of code, but at the end of this process you will have a working copy of Bob-1.
 
+## DETAILED INSTRUCTIONS to Clone
+ 
+Download Project Bob Repo from GitHub
+
+- Launch the Terminal
+- Go to the documents folder for this lecture
 
 
-## Bob-2 
+
+## Bob-2 ``
 is under  construction.  
 
 If you have questions please feel free to contact me on [https://swiftcodersla.slack.com/messages/@emil535/](url)
 
 Future additional branches will be documented here.
+``
