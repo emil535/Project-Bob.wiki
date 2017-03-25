@@ -2,7 +2,10 @@
 Project Bob is a series of three lectures which step through the creation of a simple application.  The intent is to provide a basic understanding of some of the key features that a beginner using Swift and Xcode is likely to need.
 
 ## Keynote Slide Deck
-A pdf version of the slide decks for each of the lectures is also available for download and is included when you clone the project.
+A pdf version of the slide decks for each of the lectures is also available for 
+download here:  [Project_Bob.pdf](stuff/Project_Bob.pdf)
+
+Bob-1S-Instructions.pdf and is included when you clone the project.
 
 ## What is in the code?
 - **Master Branch** contains the current final version for the completed project Bob.  This consists of code for all three phases of this project, which cover various topics.
@@ -43,7 +46,7 @@ In order to participate actively in the DEMO you will need the following: 
 
 # Quick Start 
 _If you understand how the terminal command language works you can just enter the following SIX  lines into the terminal.   
-You can get more Detailed Instructions  [here](stuff/Bob-1S-Instructions.pdf)  ._
+You can get more **Detailed Instructions** here:  [Bob-1S-Instructions.pdf](stuff/Bob-1S-Instructions.pdf)  ._
 
 `cd documents`
 
@@ -57,9 +60,9 @@ You can get more Detailed Instructions  [here](stuff/Bob-1S-Instructions.pdf)  .
 
 `ls`
 
-This will create a folder in your Documents folder called DemoBob and will clone (copy) the Bob-1S branch into a sub folder called Bob-1, which we will use during the demo.
+This will create a folder in your Documents folder called DemoBob and will clone (copy) the Bob-1S branch into a sub folder called Bob-1, which we will use during the demo.   You can **download a bash shell** of the above commands here:  [Bob-1.sh](stuff/Bob-1.sh) 
 
-You can confirm that you have the correct by set up by looking at the file:  MemberViewController.swift
+You can confirm that you have the correct by set up by looking at the file: *MemberViewController.swift*
 
 which has the comment:  **//  This is a STARTING POINT for those following the lecture for Bob-1**
 
