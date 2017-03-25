@@ -42,7 +42,7 @@ In order to participate actively in the DEMO you will need the following: 
 1. A MacBook with a copy of Xcode installed.   
 2. You should have some familiarity with SWIFT 3.0
 3. You should have some familiarity with Xcode 8.2
-4. YOU will get the most value if you download  * * 1. the Project Bob Repo for this DEMO.
+4. YOU will get the most value if you download  **1. the Project Bob Repo for this DEMO.**
 
 # Quick Start 
 _If you understand how the terminal command language works you can just enter the following SIX  lines into the terminal.   
