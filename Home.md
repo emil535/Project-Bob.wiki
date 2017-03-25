@@ -60,7 +60,14 @@ You can get more **Detailed Instructions** here:  [Bob-1S-Instructions.pdf](stuf
 
 `ls`
 
-This will create a folder in your Documents folder called DemoBob and will clone (copy) the Bob-1S branch into a sub folder called Bob-1, which we will use during the demo.   You can **download a bash shell** of the above commands here:  [Bob-1.sh](stuff/Bob-1.sh) 
+This will create a folder in your Documents folder called DemoBob and will clone (copy) the Bob-1S branch into a sub folder called Bob-1, which we will use during the demo.   
+You can **download a bash shell** of the above commands here:  [Bob-1.sh](stuff/Bob-1.sh)  Put the dowloaded bash shell file (text file) into a folder and from the terminal enter two lines:
+
+   **chmod u+x Bob-1.sh**
+
+   **./Bob-1.sh**
+
+This will execute the shell and pretty much do what the line by line entry above does.
 
 You can confirm that you have the correct by set up by looking at the file: *MemberViewController.swift*
 
@@ -92,14 +99,6 @@ You should now have enabled three lines of code and your app should run without 
 ![image](https://cloud.githubusercontent.com/assets/7109433/23767059/04fa7a3c-04bc-11e7-8fbd-14fbef6ee2b5.png)
 
 As we proceed with the lecture, we will enable (and sometimes disable) various lines of code, but at the end of this process you will have a working copy of Bob-1.
-
-## DETAILED INSTRUCTIONS to Clone
- 
-Download Project Bob Repo from GitHub
-
-- Launch the Terminal
-- Go to the documents folder for this lecture
-
 
 
 ## Bob-2 ``
