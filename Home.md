@@ -43,7 +43,7 @@ In order to participate actively in the DEMO you will need the following: 
 
 # Quick Start 
 _If you understand how the terminal command language works you can just enter the following SIX  lines into the terminal.   
-You can get more Detailed Instructions  [here](https://github.com/emil535/Project-Bob.wiki.git/stuff/Bob-1S-Instructions.pdf)  ._
+You can get more Detailed Instructions  [here](stuff/Bob-1S-Instructions.pdf)  ._
 
 `cd documents`
 
