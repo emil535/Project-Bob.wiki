@@ -77,7 +77,7 @@ which has the comment:  **//  This is a STARTING POINT for those following the l
 ***
 
 
-Download a copy of the **Project Bob** code from the **Bob-1S  Branch**
+Download a copy of the **Project Bob** code from the **Bob-1S  Branch** (the above instructions will automatically load the right Branch of this project).
 
 
 Your Main.Storyboard should look like this:
