@@ -42,7 +42,7 @@ In order to participate actively in the DEMO you will need the following: 
 4. YOU will get the most value if you download  * * 1. the Project Bob Repo for this DEMO.
 
 # Quick Start 
-_If you understand how the terminal command language works you can just enter the following SIX  lines into the terminal.   You can get more Detailed Instructions here:   [[resources/Bob-1S Instructions]] ._
+_If you understand how the terminal command language works you can just enter the following SIX  lines into the terminal.   You can get more Detailed Instructions here:    ._
 
 `cd documents`
 
