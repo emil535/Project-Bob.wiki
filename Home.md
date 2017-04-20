@@ -31,6 +31,7 @@ It also includes discussions of:
 - using notifications to detect when the Keyboard will hide
 - using validation for special type of textFields (e.g., e-mail)
 - using an ImagePicker control to select an image from the iPhone Photo Album
+- explanation of how to add images to your Simulator (so that you can display people) - PENDING
 
 ***
 
