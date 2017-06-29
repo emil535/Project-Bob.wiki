@@ -59,7 +59,7 @@ It also includes discussions of:
 
 The Bob-2 lecture is a deep dive into creating a TableView with Custom Cells which can create new listings using the UIView we developed in Bob-1 and can also edit existing entries using that same UIView.  We will cover the following topics:
 
-* It also includes discussions of:
+**It also includes discussions of:**
 * creating a file which contains the data model
 * adding a second cylinder to a Picker
 * setting up the MemberUIView to handle both New Members (add member) and Current Members (edit member)
