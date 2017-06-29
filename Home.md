@@ -23,7 +23,7 @@ In order to participate actively in the DEMO you will need the following: 
   * **_Bob-3S_** is the Branch in which we build Project Bob-3, using Core Data to persist info _(not available)_
 5. A PDF version of the slide decks for each of the lectures is also available for 
 download here.  These provide a step by step guide to the build.   
-  * For Project Bob-1 download this PDF [Project_Bob.pdf](stuff/Project_Bob.pdf)
+  * For Project Bob-1 download this PDF [Project_Bob.pdf](stuff/Project_Bob-1.pdf)
   * For Project Bob-2 download this PDF
   * Project Bob-3 PDF (to be released) 
  
